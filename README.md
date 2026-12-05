@@ -74,6 +74,19 @@ was formulated with the help of artificial intelligence.
 
 ---
 
+## Ключевые слова | Keywords
+
+Эбонионы, эбонион, эбонионизм, эбонионировать,
+неологизм, политическая сатира, политический юмор,
+имперское мышление, империализм, антивоенная сатира,
+искусственный интеллект, ChatGPT.
+
+Ebonions, Ebonion, Ebonionism, Ebonionize,
+political satire, neologism, imperialism,
+anti-war satire, artificial intelligence.
+
+---
+
 ## Авторы | Authors
 
 - **Докучаев Денис | Denis Dokuchaev**
@@ -88,3 +101,5 @@ Human & Artificial Intelligence — Creative Collaboration.
 Свободное распространение приветствуется.
 
 Sharing and spreading the term is encouraged.
+
+
