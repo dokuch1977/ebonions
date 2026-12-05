@@ -98,8 +98,12 @@ Human & Artificial Intelligence — Creative Collaboration.
 
 ---
 
-Свободное распространение приветствуется.
+## Лицензия | License
 
-Sharing and spreading the term is encouraged.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
+Свободное распространение и адаптация материалов
+с указанием авторства приветствуются.
+
+Sharing and adaptation with attribution are encouraged.
 
